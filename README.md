@@ -14,11 +14,14 @@ Aplikasi menggunakan react-router-dom dengan BrowserRouter untuk client-side rou
 - **Form State**: Dikelola menggunakan controlled components di AddProductPage lengkap dengan validasi input per field.
   
 3. **Data Fetching dan API**
+   
 Pengambilan data dilakukan secara terpisah di src/services/productService.js menggunakan fetch ke https://dummyjson.com/products. UI menangani indikator loading (LoadingState), pesan kegagalan dengan tombol coba lagi (ErrorState), dan tampilan data kosong (EmptyState).
 
 4. **Custom Hooks**
+   
 - useProducts & useProductDetail (src/hooks/useProducts.js): Mengabstraksi logika pengambilan data API dan penanganan error/loading.
 - useDebounce (src/hooks/useDebounce.js): Menunda pembaruan query pencarian ke URL State agar performa rendering tetap optimal.
   
 5. **Struktur Folder**
+   
 Kode dipisah berdasarkan tanggung jawabnya ke dalam folder components, pages, layouts, hooks, services, dan context.
